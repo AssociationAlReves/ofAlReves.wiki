@@ -1,6 +1,6 @@
 # Welcome to the ofAlReves wiki!
 
-This more a TODO list than a wiki...
+This is the list of all setup scenes
 
 ## Bellegarde setup
 ###Top computer scenes (floor screen)
