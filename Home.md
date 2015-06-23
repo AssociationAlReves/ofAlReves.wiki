@@ -1,7 +1,8 @@
-## Welcome to the ofAlReves wiki!
+# Welcome to the ofAlReves wiki!
 
 This more a TODO list than a wiki...
 
+## Bellegarde setup
 ###Top computer scenes (floor screen)
  1. WHITE
  2. Droplet video
