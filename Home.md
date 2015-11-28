@@ -3,6 +3,7 @@
 This is the list of all setup scenes
 
 ## Bellegarde setup
+Video trailer here : https://vimeo.com/137587683
 ###Top computer scenes (floor screen)
  1. WHITE
  2. Droplet video
