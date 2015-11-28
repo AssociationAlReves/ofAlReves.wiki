@@ -26,14 +26,10 @@ This is the list of all setup scenes
  9. Vasarely squares tracks
 
 
-## Fondation Vasarely (http://www.fondationvasarely.fr/) setup
-###Top computer scenes (floor screen)
+## Fondation Vasarely - setup
+###Single computer / projector scenes (floor screen)
+Ateliers Danse Numérique. More info on http://www.fondationvasarely.fr
  1. WHITE
- 2. Droplet video
- 3. Red line (star alike)
- 4. Red line fadeout
- 5. Moving square with timer starting on bell sound
- 6. (after two musics) Light bulb video
- 7. (after one music) Screen square closing scene
- 8. WHITE
- 9. WHITE
+ 2. Scrolling line terrain with dynamic holes and bumps
+ 3. Vasarely quads
+ 4. Vasarely squares tracks
